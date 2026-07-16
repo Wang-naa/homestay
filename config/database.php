@@ -1,7 +1,7 @@
 <?php
 class Database {
     private $host = "localhost";
-    private $db_name = "homestay_management";
+    private $db_name = "homestayv2";
     private $username = "root";
     private $password = "";
     public $conn;
